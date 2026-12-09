@@ -61,6 +61,7 @@ p { margin: 0; }
 .nav-links a:hover { background: var(--bg); color: var(--ink); }
 .nav-links a[aria-current="page"] { color: var(--ink); background: var(--bg); }
 .nav-links a.gov-link { color: var(--gov); }
+.nav-links a.hg-link { color: #1D5C87; }
 .nav-links a.btn { color: #fff; background: var(--ink); }
 .nav-links a.btn:hover { background: var(--accent-deep); color: #fff; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 600 15px/1 var(--f-body); padding: 15px 24px; border-radius: 999px; text-decoration: none; border: 0; cursor: pointer; transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s, background .2s; }
@@ -72,7 +73,7 @@ p { margin: 0; }
 .btn-accent { background: var(--accent); color: var(--ink); }
 .nav .btn { padding: 11px 18px; font-size: 14px; }
 .menu-btn { display: none; background: var(--bg); border: 0; color: var(--ink); border-radius: 999px; padding: 10px 16px; font: 600 14px var(--f-body); cursor: pointer; }
-@media (max-width: 1000px) {
+@media (max-width: 1280px) {
   .menu-btn { display: inline-block; }
   .nav-links { display: none; position: absolute; left: 0; right: 0; top: calc(100% + 8px); flex-direction: column; align-items: stretch; background: var(--surface); border-radius: 20px; box-shadow: var(--shadow-lg); padding: 10px; }
   .nav-links.open { display: flex; }
