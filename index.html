@@ -20,6 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,700;62..125,800&family=Figtree:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/pm.css">
 </head>
 <body data-page="home">
 <header class="nav wrap">
@@ -50,7 +51,7 @@
           <a class="btn btn-light" href="#portfolio">See my work</a>
         </div>
         <div class="hero-meta">
-          <div><b>4+</b><span>Years experience</span></div>
+          <div><b>6</b><span>Years experience</span></div>
           <div><b>20+</b><span>Businesses worked with</span></div>
           <div><b>9</b><span>Industries</span></div>
         </div>
@@ -151,6 +152,94 @@
     </div>
   </section>
 
+  <section class="pm" id="approach">
+    <div class="wrap">
+      <div class="pm-head" data-pr>
+        <span class="kicker">How I run projects</span>
+        <h2>From first idea to final handover</h2>
+        <p class="lede">Five stages, each shown with work from my portfolio. Select a stage, or let it play.</p>
+      </div>
+
+      <!-- lifecycle -->
+      <div class="pm-life">
+        <div class="pm-orbit" id="pm-orbit">
+          <svg class="pm-orbit-svg" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="pm-track" cx="50" cy="50" r="44"/>
+            <circle class="pm-flow" cx="50" cy="50" r="44"/>
+            <path class="pm-loop" id="pm-loop" d=""/>
+            <g class="pm-runner" id="pm-runner"><circle cx="50" cy="6" r="1.5"/></g>
+          </svg>
+          <div class="pm-screen" aria-hidden="true">
+            <div class="pm-screen-bar"><i></i><i></i><i></i><span id="pm-screen-label"></span></div>
+            <div class="pm-screen-body" id="pm-screen"></div>
+          </div>
+          <span class="pm-loop-label">Lessons feed the next project</span>
+          <div id="pm-stages" role="tablist" aria-label="Project lifecycle stages"></div>
+        </div>
+        <div class="pm-cap" id="pm-cap" aria-live="polite">
+          <p class="pm-step" id="pm-step"></p>
+          <h3 id="pm-title"></h3>
+          <p class="pm-text" id="pm-text"></p>
+          <p class="pm-proof" id="pm-proof"></p>
+          <ul class="pm-keys" id="pm-keys"></ul>
+          <div class="pm-ctrl">
+            <button type="button" class="pm-btn" id="pm-prev" aria-label="Previous stage">←</button>
+            <div class="pm-prog"><i id="pm-bar"></i></div>
+            <button type="button" class="pm-btn" id="pm-next" aria-label="Next stage">→</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- methodologies -->
+      <div class="pm-sub" data-pr>
+        <span class="kicker">Methodologies</span>
+        <h3 class="pm-h3">Choosing the right way to deliver</h3>
+      </div>
+      <div class="meth" id="meth">
+        <div class="meth-tabs" role="tablist" aria-label="Delivery methodologies">
+          <button type="button" role="tab" data-m="predictive">Predictive</button>
+          <button type="button" role="tab" data-m="agile">Agile</button>
+          <button type="button" role="tab" data-m="scrum">Scrum</button>
+          <button type="button" role="tab" data-m="kanban">Kanban</button>
+          <button type="button" role="tab" data-m="hybrid">Hybrid</button>
+        </div>
+        <div class="meth-stage">
+          <div class="meth-fig" id="meth-fig" aria-hidden="true"></div>
+          <div class="meth-copy" id="meth-copy"></div>
+        </div>
+      </div>
+
+      <!-- principles -->
+      <div class="pm-sub" data-pr>
+        <span class="kicker">Principles</span>
+        <h3 class="pm-h3">The principles behind how I work</h3>
+        <p class="pm-note">Based on the six core principles in PMI's <i>PMBOK® Guide</i>, Eighth Edition.</p>
+      </div>
+      <ol class="princ" id="princ"></ol>
+      <div class="domains" data-pr>
+        <span>Seven performance domains</span>
+        <ul><li>Governance</li><li>Scope</li><li>Schedule</li><li>Finance</li><li>Stakeholders</li><li>Resources</li><li>Risk</li></ul>
+      </div>
+    </div>
+
+    <!-- ethics -->
+    <div class="ethics">
+      <div class="wrap">
+        <div class="ethics-head" data-pr>
+          <span class="kicker">Professional ethics</span>
+          <h3 class="pm-h3">Trust is part of the job</h3>
+          <p>I hold myself to the four values in PMI's Code of Ethics and Professional Conduct.</p>
+        </div>
+        <ul class="ethics-list">
+          <li data-pr><b>Responsibility</b><span>I own my decisions, including the ones I didn't make in time, and their consequences.</span></li>
+          <li data-pr><b>Respect</b><span>I treat people, their time and the resources they trust me with carefully.</span></li>
+          <li data-pr><b>Fairness</b><span>I decide on the facts, without favouritism, and I'm open about any conflict of interest.</span></li>
+          <li data-pr><b>Honesty</b><span>I report the real status, including bad news, early and clearly.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="portfolio" style="padding-top:20px">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -222,7 +311,7 @@
 <footer>
   <div class="wrap">
     <span>© 2026 Ekpere Abundance, CAPM · Project &amp; Operations Manager</span>
-    <span><a href="/ai-governance/">AI Governance &amp; Management</a> · <a href="#contact">Contact</a></span>
+    <span><a href="/ai-governance/">AI Governance &amp; Management</a> · <a href="/humanitarian-grants/">Humanitarian Grants</a> · <a href="#contact">Contact</a></span>
   </div>
 </footer>
 
@@ -239,5 +328,6 @@
 </div>
 
 <script src="/assets/site.js" defer></script>
+<script src="/assets/pm.js" defer></script>
 </body>
 </html>
